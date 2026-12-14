@@ -1,0 +1,12 @@
+{
+  "min_firmware": "1.1.0-beta.4",
+  "metadata": {
+    "id": "Toadym.NGPC",
+    "name": "Neo Geo Pocket Color",
+    "version": "1.0.0",
+    "author": "Kitrinx / ToadyM"
+  },
+  "bitstreams": [
+    { "target": "gamebub_rev4", "filename": "ngpc_rev4.bit" }
+  ]
+}

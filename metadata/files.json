@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "id": 0,
+      "label": "Cartridge",
+      "user_selected": true,
+      "extensions": ["ngp", "ngc", "npc"],
+      "optional": true,
+      "read_only": true,
+      "address": "0x20000000",
+      "max_size": "0x400000"
+    },
+    {
+      "id": 2,
+      "label": "Colour BIOS",
+      "filename": "boot0.rom",
+      "optional": false,
+      "read_only": true,
+      "address": "0x10000000",
+      "max_size": "0x10000"
+    },
+    {
+      "id": 3,
+      "label": "Mono BIOS",
+      "filename": "boot1.rom",
+      "optional": true,
+      "read_only": true,
+      "address": "0x10010000",
+      "max_size": "0x10000"
+    },
+    {
+      "id": 1,
+      "label": "Save",
+      "dependent_on_0": true,
+      "extensions": ["sav"],
+      "optional": true,
+      "read_only": false,
+      "address": "0x30000000",
+      "max_size": "0x400000"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+    "settings":  [
+                     {
+                         "id":  16,
+                         "label":  "Video Scale",
+                         "address":  "0xE0000000",
+                         "mask":  0,
+                         "default":  2,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "1x (160 x 152)",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "2x (320 x 304)",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "3x (480 x 456)",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Stretch (505 x 480)",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  13,
+                         "label":  "Audio volume",
+                         "address":  "0x00000034",
+                         "mask":  0,
+                         "default":  4,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "50%",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "75%",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "100%",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "125%",
+                                           "value":  3
+                                       },
+                                       {
+                                           "label":  "150%",
+                                           "value":  4
+                                       },
+                                       {
+                                           "label":  "175%",
+                                           "value":  5
+                                       },
+                                       {
+                                           "label":  "200%",
+                                           "value":  6
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  14,
+                         "label":  "A button",
+                         "address":  "0x00000038",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "A",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "B",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "X",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Y",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  15,
+                         "label":  "B button",
+                         "address":  "0x0000003C",
+                         "mask":  0,
+                         "default":  1,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "A",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "B",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "X",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Y",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  11,
+                         "label":  "Turbo A",
+                         "address":  "0x0000002C",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "Off",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "Slow",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "Medium",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Fast",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  12,
+                         "label":  "Turbo B",
+                         "address":  "0x00000030",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "Off",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "Slow",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "Medium",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Fast",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  0,
+                         "label":  "System",
+                         "address":  "0x00000000",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "NGPC (colour)",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "NGP (mono)",
+                                           "value":  1
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  1,
+                         "label":  "BIOS language",
+                         "address":  "0x00000004",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "English",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "Japanese",
+                                           "value":  1
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  2,
+                         "label":  "NGP palette",
+                         "address":  "0x00000008",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "B\u0026W",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "Red",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "Green",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "Blue",
+                                           "value":  3
+                                       },
+                                       {
+                                           "label":  "Classic",
+                                           "value":  4
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  3,
+                         "label":  "Skip BIOS animation",
+                         "address":  "0x0000000C",
+                         "mask":  0,
+                         "default":  1,
+                         "type":  "checkbox",
+                         "value":  1
+                     },
+                     {
+                         "id":  4,
+                         "label":  "LCD persistence",
+                         "address":  "0x00000010",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "checkbox",
+                         "value":  1
+                     },
+                     {
+                         "id":  5,
+                         "label":  "Saturation",
+                         "address":  "0x00000014",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "list",
+                         "items":  [
+                                       {
+                                           "label":  "75%",
+                                           "value":  0
+                                       },
+                                       {
+                                           "label":  "50%",
+                                           "value":  1
+                                       },
+                                       {
+                                           "label":  "25%",
+                                           "value":  2
+                                       },
+                                       {
+                                           "label":  "100%",
+                                           "value":  3
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  6,
+                         "label":  "Palette at frame edge",
+                         "address":  "0x00000018",
+                         "mask":  0,
+                         "default":  0,
+                         "type":  "checkbox",
+                         "value":  1
+                     },
+                     {
+                         "id":  7,
+                         "label":  "Auto power on",
+                         "address":  "0x0000001C",
+                         "mask":  0,
+                         "default":  1,
+                         "type":  "checkbox",
+                         "value":  1
+                     }
+                 ]
+}
