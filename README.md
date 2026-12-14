@@ -82,28 +82,6 @@ Dump the BIOS files from your own console.
 - Put your game ROMs anywhere on the SD card.
 - Start the core and choose a ROM. The save file is created the first time the game saves.
 
-## Building
-
-You need the Game Bub framework toolchain: Mill, a JDK, Python with `edalize`, and Vivado. From the `fpga` folder:
-
-```
-python scripts/build_core.py ^
-  --name NGPC ^
-  --target gamebub_rev4 ^
-  --build-root build ^
-  --core-class ngpc.HandheldNgpc ^
-  --additional-file-dirs rtl
-```
-
-Adjust the paths and the line continuation character for your shell, then rename the finished bitstream to `ngpc_rev4.bit` if needed.
-
-## Framework changes
-
-Video Scale needs two small additions to the Game Bub framework in `fpga/src/main/scala/platform/handheld/HandheldTop.scala`, so the setting works without new firmware:
-
-- A write-only Video Scale register at `0xF1001020`.
-- An alias of that register at `0xE0000000`, because the stock firmware only accepts setting addresses below `0xF0000000`.
-
 ## Credits
 
 This core is the work of the people below. Nothing here would exist without them.
